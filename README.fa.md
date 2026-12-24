@@ -29,7 +29,7 @@
 
 | زبان | وب‌سایت | README | PDF | EPUB |
 | --- | --- | --- | --- | --- |
-| 🇮🇷 فارسی | [خواندن در وب‌سایت](https://book.dlgrv.com/fa/) | [README.fa.md](README.fa.md) | — | — |
+| 🇮🇷 فارسی | [خواندن در وب‌سایت](https://book.dlgrv.com/fa/) | [README.fa.md](README.fa.md) | [دانلود PDF](https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-fa.pdf) | [دانلود EPUB](https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-fa.epub) |
 | 🇬🇧 English | [Read on the site](https://book.dlgrv.com/en/) | [README.md](README.md) | [Download PDF](https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-en.pdf) | [Download EPUB](https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-en.epub) |
 | 🇷🇺 Русский | [Читать на сайте](https://book.dlgrv.com/ru/) | [README.ru.md](README.ru.md) | [Скачать PDF](https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-ru.pdf) | [Скачать EPUB](https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-ru.epub) |
 | 🇨🇳 中文 | [在网站阅读](https://book.dlgrv.com/zh/) | [README.zh.md](README.zh.md) | [下载 PDF](https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-zh.pdf) | [下载 EPUB](https://github.com/dlgrv/HowToLiveBetter/releases/download/ebooks-latest/HowToLiveBetter-zh.epub) |

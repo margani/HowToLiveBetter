@@ -41,7 +41,7 @@ jobs:
       fail-fast: false
       matrix:
         # CI matrix may be a subset of translate/langs.json; keep in sync when adding ebook locales.
-        lang: [en, ru, zh, es, pt, ar, id]
+        lang: [en, ru, zh, es, pt, ar, id, fa]
     steps:
       - uses: actions/checkout@v4
 
@@ -149,12 +149,12 @@ jobs:
           mapfile -t files < <(find dist -maxdepth 1 -type f \
             \( -name 'HowToLiveBetter-*.epub' -o -name 'HowToLiveBetter-*.pdf' \
                -o -name 'HowToLiveBetter-*.html' -o -name 'HowToLiveBetter-*.apkg' \) | sort)
-          if [ "${#files[@]}" -ne 28 ]; then
-            echo "expected 28 assets, got ${#files[@]}"
+          if [ "${#files[@]}" -ne 32 ]; then
+            echo "expected 32 assets, got ${#files[@]}"
             ls -l dist
             exit 1
           fi
-          notes="Built from ${GITHUB_SHA::7}. EPUB, PDF, offline HTML and Anki deck for en, ru, zh, es, pt, ar, id."
+          notes="Built from ${GITHUB_SHA::7}. EPUB, PDF, offline HTML and Anki deck for en, ru, zh, es, pt, ar, id, fa."
           notes="$notes Assets are replaced on each main build; download URLs stay fixed."
           if gh release view ebooks-latest >/dev/null 2>&1; then
             gh release edit ebooks-latest --title "Ebooks (EPUB / PDF)" --notes "$notes"

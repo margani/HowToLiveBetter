@@ -83,4 +83,5 @@ test('buildOffline(ar): rtl direction', () => {
   buildOffline('ar', out);
   const html = readFileSync(out, 'utf8');
   assert.match(html, /<html lang="ar" dir="rtl">/);
+  assert.match(html, /\[dir=rtl\] pre\{white-space:pre-wrap/);
 });

@@ -286,14 +286,15 @@ test('missing chapter file fails', () => {
   assert.throws(() => readBook('nope'), /unknown --lang/);
 });
 
-test('every locale has a unique ebook id and RTL is ar-only', () => {
+test('every locale has a unique ebook id and RTL is ar and fa', () => {
   const codes = loadLangs().map((row) => row.code);
   for (const code of codes) {
     assert.match(EBOOK_IDS[code] ?? '', /^urn:uuid:[0-9a-f-]+$/, code);
   }
   assert.equal(new Set(Object.values(EBOOK_IDS)).size, Object.keys(EBOOK_IDS).length);
   assert.equal(isRtl('ar'), true);
-  for (const code of codes.filter((c) => c !== 'ar')) {
+  assert.equal(isRtl('fa'), true);
+  for (const code of codes.filter((c) => c !== 'ar' && c !== 'fa')) {
     assert.equal(isRtl(code), false);
   }
 });

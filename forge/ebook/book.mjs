@@ -166,7 +166,7 @@ export const unique = (arr) => [...new Set(arr)];
 // attributes, and Typst running-head mirroring key off this (see epub/build.mjs
 // and pdf/template.typ). Typst itself infers paragraph direction from
 // `#set text(lang: "ar")`, so no per-paragraph tagging is needed.
-export const RTL_LANGS = new Set(['ar']);
+export const RTL_LANGS = new Set(['ar', 'fa']);
 export const isRtl = (code) => RTL_LANGS.has(code);
 
 // Stable per-locale EPUB identifiers. Every code in translate/langs.json needs

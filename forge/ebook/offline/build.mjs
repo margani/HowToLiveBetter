@@ -104,6 +104,10 @@ dl.entry dt{color:var(--faint);font-family:var(--sans);font-size:12px;white-spac
 dl.entry dd{margin:0;color:var(--mut)}
 a{color:var(--accent)}
 footer{max-width:46rem;margin:0 auto;padding:0 16px 48px;color:var(--faint);font-family:var(--sans);font-size:12px;line-height:1.6}
+/* A long code line or DOI widens the page, and a right-to-left page then opens on blank space. */
+[dir=rtl] pre{white-space:pre-wrap;unicode-bidi:plaintext}
+[dir=rtl] main{overflow-wrap:anywhere}
+[dir=rtl] dl.entry{grid-template-columns:max-content minmax(0,1fr)}
 `;
 
 const FILTER_JS = `
